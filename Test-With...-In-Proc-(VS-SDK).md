@@ -24,7 +24,7 @@ Hello, Microsoft Visual Studio!
 ### DTE2 Automation Object
 
 You can also access the `DTE2` object from `EnvDTE80.dll` like this:
-```
+```cs
 void Hello(DTE2 dte)
 {
     dte.ToolWindows.CommandWindow.Parent.Activate();
