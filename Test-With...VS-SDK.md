@@ -31,3 +31,15 @@ void Hello(DTE2 dte)
     dte.ToolWindows.CommandWindow.SendInput("Help.About", false);
 }
 ```
+
+### UI Thread
+
+If you need to start on the UI thread, you can use the `[STAThread]` attribute:
+
+```cs
+[STAThread]
+void RunOnUIThread()
+{
+    Console.WriteLine(Thread.CurrentThread.GetApartmentState());
+}
+```
